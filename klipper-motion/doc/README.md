@@ -12,12 +12,16 @@ moves and better input-shaper tuning.
 - **Sweeping-vibrations** resonance test and `accel_per_hz` for input-shaper calibration.
 - Junction-deviation / centripetal cornering for smoother direction changes.
 - A tuned lookahead flush time for more consistent motion planning.
+- Newer EI, 2HUMP_EI and 3HUMP_EI input shapers, the same definitions mainline Klipper uses.
 
 ## Using it
 
-Install the plugin; the three U1 Base Layer motion plugins it asks for come with it, Klipper
+Install the plugin; the four U1 Base Layer motion plugins it asks for come with it, Klipper
 restarts and the new behavior is active. Use the standard
 resonance-testing and input-shaper workflow (`TEST_RESONANCES`, `SHAPER_CALIBRATE`).
+
+Re-run input-shaper calibration after installing: a shaper saved before was chosen with the old
+definitions.
 
 ## Notes
 

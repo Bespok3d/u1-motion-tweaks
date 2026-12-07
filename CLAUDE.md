@@ -22,11 +22,13 @@ Both are Klipper config, assets and shell only; this repo carries no Python.
 It also ships two collections (`kind:collection`, a members list with no payload of its own):
 
 - **klipper-motion** - Cleaner surfaces and quieter moves: the U1 Base Layer motion plugins
-  (u1-base-resonance-tester, u1-base-shaper-calibrate, u1-base-toolhead). It was a patch plugin
-  through 0.1.3; since 0.1.4 the base layer owns the patching and this is the set that installs it.
-- **performance-pack** - "Performance Pack": klipper-motion, tmc-autotune, tmc-low-current, and
-  purge-line-back (the last one lives in the `u1-klipper-config-enhancers` repo; a collection may
-  name a member from another repo, and a member may itself be a collection - klipper-motion is one).
+  (u1-base-resonance-tester, u1-base-shaper-calibrate, u1-base-shaper-defs, u1-base-toolhead). It
+  was a patch plugin through 0.1.3; since 0.1.4 the base layer owns the patching and this is the set
+  that installs it.
+- **performance-pack** - "Performance Pack": klipper-motion, u1-base-pid-calibrate, tmc-autotune,
+  tmc-low-current, and purge-line-back (purge-line-back lives in the `u1-klipper-config-enhancers`
+  repo and u1-base-pid-calibrate in `u1-base`; a collection may name a member from another repo, and
+  a member may itself be a collection - klipper-motion is one).
 
 Read `README.md` for the repo's layout, build, and release mechanics before you change anything.
 

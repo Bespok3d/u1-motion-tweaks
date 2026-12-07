@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 - 2026-12-07
+
+- Newer input shapers: EI, 2HUMP_EI and 3HUMP_EI now use the same definitions as mainline Klipper,
+  which cancel vibration better. They come from the new U1 Base shaper definitions plugin, which
+  installs with this one. Re-run input-shaper calibration after updating.
+
 ## 0.1.5 - 2026-11-05
 
 - The first release of Smoother Motion as a set of three U1 Base Layer plugins to reach the store.

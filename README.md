@@ -17,11 +17,12 @@ Plugins:
 Collections (`kind:collection`, no payload of their own, they install a set of plugins in one go):
 
 - **klipper-motion** - Cleaner surfaces and quieter moves: installs the U1 Base Layer motion plugins
-  (resonance tester, shaper calibrate, toolhead). A patch plugin through 0.1.3; the base layer owns
-  the patching now.
-- **performance-pack** - "Performance Pack": klipper-motion, tmc-autotune, tmc-low-current, and
-  purge-line-back. `purge-line-back` ships from the `u1-klipper-config-enhancers` repo; a collection
-  may name a member published by another repo, and a member may itself be a collection.
+  (resonance tester, shaper calibrate, shaper definitions, toolhead). A patch plugin through 0.1.3;
+  the base layer owns the patching now.
+- **performance-pack** - "Performance Pack": klipper-motion, u1-base-pid-calibrate, tmc-autotune,
+  tmc-low-current, and purge-line-back. `purge-line-back` ships from the `u1-klipper-config-enhancers`
+  repo and `u1-base-pid-calibrate` from `u1-base`; a collection may name a member published by
+  another repo, and a member may itself be a collection.
 
 ## Layout
 
