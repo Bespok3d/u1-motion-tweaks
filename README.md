@@ -115,6 +115,11 @@ rather manage it yourself, you are welcome to contact the org to claim it back. 
 that it stays actively maintained: a claimed plugin left to rot will be reclaimed so users are never
 stranded on an abandoned package.
 
+## Questions and help
+
+Talk about Bespok3d on the [Bespok3d Discord](https://discord.gg/ErHMzNCHrE).
+Botspok3d is there: it knows all the docs, answers questions, helps sort issues and reports bugs.
+
 ## Support this project
 
 `tmc-autotune` and `performance-pack` are Bespok3d's own work. `klipper-motion` and `tmc-low-current`
